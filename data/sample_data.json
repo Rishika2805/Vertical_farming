@@ -1,0 +1,9 @@
+{
+    "plant_type": "Lettuce",
+    "growth_stage": "Vegetative",
+    "last_watering": "2026-03-29T14:49:33.969008",
+    "watering_interval_hours": 12,
+    "watering_duration_seconds": 5,
+    "light_schedule_start": "06:00",
+    "light_duration_hours": 14
+}
